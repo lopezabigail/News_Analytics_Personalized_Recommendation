@@ -1,0 +1,14 @@
+autos          : car, ford, corvette, chevy, motorcycle, vehicle, spied, hyundai, suv, crash
+entertainment  : celebrity, game, celebs, wwj, star, novel, celeb, book, xbox, comic
+finance        : stock, financial, boeing, tax, retirement, housing, company, money, microsoft, job
+foodanddrink   : restaurant, recipe, food, menu, chef, flavor, bar, taste, taco, cooking
+health         : health, vaping, diet, doctor, cancer, weight, hospital, flu, food, medical
+lifestyle      : meghan, dog, zodiac, idea, kansa city, princess, gift, royal, fashion, woman
+movies         : movie, film, trailer, actor, actress, filming, oscar, role, eva, jennifer
+music          : music, concert, rapper, singer, band, tour, album, musician, song, soundtrack
+news           : trump, police, google, sacramento, shooting, impeachment, republican, president, election, apple
+sports         : ufc, nfl, team, coach, patriot, tenn, game, player, nba, nascar
+travel         : hotel, flight, airline, maine, travel, restaurant, airport, tourist, plane, cruise
+tv             : show, series, kardashian, star, episode, brighton, watch, sign newsletter, bachelor, host
+video          : report, cnn, buzz, trump, impeachment, storyful, nov, puppy, dog, speaks
+weather        : fire, weather, temperature, storm, snow, tornado, climate, boat, rain, cold

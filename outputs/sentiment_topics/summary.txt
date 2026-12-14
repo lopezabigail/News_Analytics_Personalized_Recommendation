@@ -1,0 +1,52 @@
+SENTIMENT ANALYSIS (VADER)
+========================================
+Positive : 29,139 articles (44.7%)   CTR = 3.51%
+Neutral  : 10,294 articles (15.8%)   CTR = 3.78%
+Negative : 25,805 articles (39.6%)   CTR = 5.02%
+
+Most positive headlines:
+  +0.997  Gigantic bull "moos" his appreciation when he gets his ear scratched
+  +0.997  Golden Retriever adorably guilty of playing in the mud
+  +0.996  Oscars: These Are the 42 Films Vying for Best Picture
+  +0.996  'Voice' fans love heartthrob who looks like 'combination of Tom Cruise and Christian Bale'
+  +0.996  Majestic & happy elephants enjoy swim in river
+
+Most negative headlines:
+  -0.995  Firefighters Battle Bushfires North of Sydney as 'Catastrophic' Fires Expected Tuesday
+  -0.994  Man pleads guilty to murder of Shelby Police officer Tim Brackeen
+  -0.994  Oklahoma officer convicted of 2nd-degree murder
+  -0.993  Man is convicted of hate crime in attack on black employee at a Whole Foods Market
+  -0.993  Teen found guilty of manslaughter in violent beating death of 62-year-old disabled man
+
+
+K-MEANS CLUSTERS (K=15)
+========================================
+Cluster  0 (    1 articles, mostly 'music'): entertainment, source, phoenix, party, stop, purpose, covered, shop, one, started
+Cluster  1 (29,802 articles, mostly 'news'): year, one, say, day, make, time, get, state, first, home
+Cluster  2 (1,329 articles, mostly 'sports'): star, look, nba, year, see, season, like, time, former, basketball
+Cluster  3 (6,291 articles, mostly 'sports'): game, season, win, first, series, football, state, astros, team, night
+Cluster  4 (4,793 articles, mostly 'sports'): week, nfl, team, patriot, brown, season, game, injury, raven, sunday
+Cluster  5 (4,134 articles, mostly 'news'): police, man, old, year, shooting, said, officer, shot, woman, found
+Cluster  6 (2,385 articles, mostly 'news'): trump, president, donald, syria, ukraine, house, former, white, republican, administration
+Cluster  7 (2,222 articles, mostly 'news'): school, high, student, weather, today, forecast, football, week, district, teacher
+Cluster  8 (1,392 articles, mostly 'news'): impeachment, trump, inquiry, house, hearing, president, democrat, ukraine, public, republican
+Cluster  9 (  593 articles, mostly 'sports'): lion, detroit, bear, packer, game, piston, week, stafford, wing, red
+Cluster 10 (2,817 articles, mostly 'weather'): fire, weather, wind, california, snow, storm, wildfire, firefighter, area, rain
+Cluster 11 (  296 articles, mostly 'news'): apartment, rent, curious, get, price, budget, amenity, dollar, locally, go
+Cluster 12 (2,091 articles, mostly 'news'): crash, car, driver, vehicle, police, killed, road, highway, near, county
+Cluster 13 (5,137 articles, mostly 'news'): new, york, city, year, jersey, holiday, open, orleans, one, time
+Cluster 14 (1,955 articles, mostly 'news'): best, find, top, photo, city, rating, rundown, spot, business, hoodline
+
+
+LDA TOPICS
+========================================
+Topic  1: school, student, high, death, make, first, new, post, people, health
+Topic  2: new, city, million, district, miami, beach, county, federal, detroit, sale
+Topic  3: weather, area, south, florida, across, day, power, state, event, university
+Topic  4: police, said, man, crash, county, fire, car, road, two, street
+Topic  5: injury, company, new, patriot, report, court, wednesday, kansa, great, sheriff
+Topic  6: game, team, season, week, win, football, first, state, night, coach
+Topic  7: back, time, nfl, week, get, look, brown, thing, first, new
+Topic  8: best, world, long, get, series, new, california, show, year, national
+Topic  9: trump, president, house, impeachment, former, state, news, say, donald, said
+Topic 10: year, old, woman, home, family, said, life, child, say, man

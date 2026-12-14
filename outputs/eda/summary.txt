@@ -1,0 +1,21 @@
+
+DATASET SUMMARY - MIND-small
+=============================
+Total unique news articles : 65,238
+Number of categories       : 18
+Number of subcategories    : 270
+Largest category           : news (20,039 articles)
+Average article length     : 45.6 words
+
+Total users                : 94,057
+Total impressions shown    : 8,584,442
+Total clicks               : 347,727
+Overall click-through rate : 4.05%
+Highest-CTR category       : sports (5.75%)
+Lowest-CTR category        : travel (2.43%)
+
+Avg articles read per user : 23.0
+Median articles per user   : 14
+Peak click hour            : 8:00
+Busiest day                : Friday
+Date range                 : 2019-11-09 to 2019-11-15

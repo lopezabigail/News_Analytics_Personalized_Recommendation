@@ -1,0 +1,114 @@
+HYBRID RECOMMENDER - RESULTS
+============================================================
+Best weights: content=0.6, collaborative=0.1, popularity=0.3
+SVD factors: 64, explained variance: 12.84%
+Test sessions: 5,000
+
+                Method    AUC    MRR  nDCG@5  nDCG@10  HitRate@5
+                Random 0.5020 0.2176  0.2191   0.2818     0.3760
+            Popularity 0.5268 0.2332  0.2408   0.3012     0.4126
+Content-based (TF-IDF) 0.5800 0.2758  0.2950   0.3560     0.4900
+   Collaborative (SVD) 0.5179 0.2310  0.2387   0.2985     0.4114
+                Hybrid 0.5848 0.2751  0.2956   0.3541     0.4904
+
+PERSONALIZATION QUALITY (300 users)
+  Category alignment: 0.7017
+  Personalization (1 - overlap): 0.9773
+  Unique articles recommended: 1,293
+  Catalog coverage: 0.0198
+
+
+EXAMPLE RECOMMENDATIONS
+
+USER U79460
+----------------------------------------------------------------------
+Recently read:
+  [health    ] NBA star Draymond Green lost 25 pounds in 6 weeks by eating more protein and cutting out alcohol
+  [sports    ] MLB bans women who flashed their chests behind home plate during Game 5 of World Series
+  [sports    ] Was Willie Taggart the Worst Hire of the 2018 Coaching Class? | McMurphy's Law
+  [news      ] LA firefighter banked $360,010 in overtime pay in one year, city audit finds
+  [foodanddrink] The best independent bakery in every state
+
+Top 10 recommendations:
+   1. [sports    ] Brett McMurphy's College Football Bowl Projections After Week 11
+      -> because you read: College football Week 8 bowl projections: Baylor surges into New Year'
+   2. [sports    ] Texas, OU called for unsportsmanlike conduct 30 minutes before kick
+      -> because you read: Texas, OU called for unsportsmanlike 30 minutes before kick
+   3. [tv        ] Katie Couric Says Matt Lauer 'Ultimately Turned Out to Be Two Very Different People'
+      -> because you read: Katie Holmes Looked Incredible in a Black Dress and Sheer Tights in Ne
+   4. [health    ] Ree Drummond Says a Low-Carb Diet Is the Secret to Her Incredible Weight Loss
+      -> because you read: 11 of the Most Inspirational Weight-Loss Transformations
+   5. [travel    ] Here's the Best Small Town in Every State
+      -> because you read: The best independent bakery in every state
+   6. [health    ] The Latest Weight Loss Pills That Work And the Ones That Don't
+      -> because you read: 11 of the Most Inspirational Weight-Loss Transformations
+   7. [sports    ] Winners, losers from Seahawks' wild overtime win over 49ers on 'Monday Night Football'
+      -> because you read: NFL winners, losers: Cowboys need to rebound, Patriots keep winning
+   8. [health    ] This Man Ate Only Potatoes For One Year and Lost 117 Pounds
+      -> because you read: NBA star Draymond Green lost 25 pounds in 6 weeks by eating more prote
+   9. [health    ] 13 Best Fall Superfoods for Weight Loss
+      -> because you read: 11 of the Most Inspirational Weight-Loss Transformations
+  10. [health    ] Jess Lost 75 Pounds Without Counting Calories and Did This 1 Inspiring Thing Before Every Meal
+      -> because you read: 'I Lost 125 Pounds By Making One Tiny Change Every Week'
+
+USER U5660
+----------------------------------------------------------------------
+Recently read:
+  [foodanddrink] For the first time ever, a US cheese is named best in the world
+  [news      ] Brazilian 'forest guardian' killed by illegal loggers in ambush
+  [news      ] Pregnant Florida woman uses AR-15 to fatally shoot armed intruder
+  [news      ] Trump is reportedly pardoning a Navy SEAL convicted of taking a photo with a dead ISIS fighter
+  [video     ] Maya Rockeymoore Cummings to run for her husband's seat
+
+Top 10 recommendations:
+   1. [news      ] Fast food cashier and manager fired for refusing to serve police officer
+      -> because you read: Dallas police officer hit, injured by vehicle while directing traffic
+   2. [news      ] 37 Years After His Wife Is Found Dead with an Ax in Her Skull, Husband Is Arrested
+      -> because you read: Pregnant Florida woman uses AR-15 to fatally shoot armed intruder
+   3. [travel    ] Threatening note found on plane in Atlanta
+      -> because you read: Atlanta airport briefly stops flights for security check
+   4. [news      ] Homicide investigation underway after person found shot, killed inside vehicle, OKC police say
+      -> because you read: Person rescued after leading officers on chase, falling 25 feet into r
+   5. [news      ] Teenage girl charged with murder after police say she tied down and killed an animal rescue advocate
+      -> because you read: Person rescued after leading officers on chase, falling 25 feet into r
+   6. [news      ] Father of Atatiana Jefferson dies of heart attack, family spokesperson says
+      -> because you read: Dallas police officer hit, injured by vehicle while directing traffic
+   7. [news      ] Hero Police Officer Saves Driver From Fiery Crash
+      -> because you read: Dallas police officer hit, injured by vehicle while directing traffic
+   8. [news      ] Maya Rockeymoore Cummings, widow of Baltimore Rep. Elijah Cummings, will seek his seat in Congress
+      -> because you read: Maya Rockeymoore Cummings to run for her husband's seat
+   9. [news      ] Roommate, her boyfriend charged in death of missing Atlanta student
+      -> because you read: Canadian Snowbird plane crashes during Atlanta air show
+  10. [news      ] Nurse took in disabled teen, then tortured and killed her, police say.
+      -> because you read: Person rescued after leading officers on chase, falling 25 feet into r
+
+USER U10617
+----------------------------------------------------------------------
+Recently read:
+  [news      ] Election Day 2019: Most Important Races and What to Watch For
+  [news      ] Sessions wins endorsement from key GOP senators
+  [weather   ] Next week's Arctic blast will be so cold, forecasters expect it to break 170 records across US
+  [sports    ] Five questions the second College Football Playoff rankings will answer
+  [lifestyle ] 17 Outdated Office Etiquette Rules That Are So Laughable Today
+
+Top 10 recommendations:
+   1. [sports    ] Opinion: Consensus at the top of the College Football Playoff rankings, but who's No. 4?
+      -> because you read: Five questions the second College Football Playoff rankings will answe
+   2. [sports    ] LSU jumps Ohio State for No. 1 spot in College Football Playoff rankings
+      -> because you read: Five questions the second College Football Playoff rankings will answe
+   3. [weather   ] This Arctic blast is in its final day. But the cold isn't over quite yet
+      -> because you read: Next week's Arctic blast will be so cold, forecasters expect it to bre
+   4. [weather   ] Deadly Arctic blast breaks records set more than 100 years ago
+      -> because you read: Next week's Arctic blast will be so cold, forecasters expect it to bre
+   5. [sports    ] LSU, Ohio State, and Clemson control path to College Football Playoff, but who else does too?
+      -> because you read: Five questions the second College Football Playoff rankings will answe
+   6. [sports    ] Winners and losers in second College Football Playoff rankings include LSU and Alabama
+      -> because you read: Five questions the second College Football Playoff rankings will answe
+   7. [movies    ] New Movies and TV Shows You'll Be Able to Cozy Up With on Netflix in November
+      -> because you read: 17 Hallmark Movies That Are Totally Worth Watching
+   8. [sports    ] College Football Playoff rankings: Ohio State No. 1 no more
+      -> because you read: Five questions the second College Football Playoff rankings will answe
+   9. [sports    ] Kyle Shanahan blasts 49ers WRs over dropped passes
+      -> because you read: Kyle Shanahan had quite the burn for Dan Snyder and the Washington Red
+  10. [sports    ] College Football Playoff picture: 4 in, 2 out, 5 to watch
+      -> because you read: Five questions the second College Football Playoff rankings will answe
